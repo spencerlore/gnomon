@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { light, phaseAt, phaseForHour, sunPosition, sunTimes } from '../src/gnomon.ts';
-import type { PhaseName } from '../src/gnomon.ts';
+import { light, phaseAt, phaseForHour, sunPosition, sunTimes } from '../src/solar-position.ts';
+import type { PhaseName } from '../src/solar-position.ts';
 
 const MIN = 60000;
 const utc = (s: string) => new Date(s + 'Z');

@@ -1,5 +1,5 @@
 {
-  "name": "gnomon",
+  "name": "solar-position",
   "version": "0.1.0",
   "description": "Where the sun is for a time and place, and what part of the day that makes it.",
   "author": "Spencer Lore",
@@ -7,12 +7,12 @@
   "type": "module",
   "exports": {
     ".": {
-      "types": "./dist/gnomon.d.ts",
-      "default": "./dist/gnomon.js"
+      "types": "./dist/solar-position.d.ts",
+      "default": "./dist/solar-position.js"
     }
   },
   "bin": {
-    "gnomon": "dist/cli.js"
+    "solar-position": "dist/cli.js"
   },
   "files": [
     "dist"

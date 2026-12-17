@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// gnomon <lat> <lon> [date]    The day's sun times for a place, and the phase right now.
-import { light, phaseAt, sunPosition, sunTimes } from './gnomon.ts';
+// solar-position <lat> <lon> [date]    The day's sun times for a place, and the phase right now.
+import { light, phaseAt, sunPosition, sunTimes } from './solar-position.ts';
 
 const [la, lo, when] = process.argv.slice(2);
 const lat = Number(la), lon = Number(lo);
 if (la === undefined || lo === undefined || !(Math.abs(lat) <= 90) || !(Math.abs(lon) <= 180)) {
-  console.error('usage: gnomon <lat> <lon> [date]\n  gnomon 37.98 23.73\n  gnomon 37.98 23.73 2026-06-21\n  gnomon 37.98 23.73 2026-06-21T18:30:00Z');
+  console.error('usage: solar-position <lat> <lon> [date]\n  solar-position 37.98 23.73\n  solar-position 37.98 23.73 2026-06-21\n  solar-position 37.98 23.73 2026-06-21T18:30:00Z');
   process.exit(1);
 }
 
@@ -13,7 +13,7 @@ if (la === undefined || lo === undefined || !(Math.abs(lat) <= 90) || !(Math.abs
 const bare = when !== undefined && /^\d{4}-\d{2}-\d{2}$/.test(when);
 const date = when === undefined ? new Date() : new Date(bare ? Date.parse(when) + 43200000 - lon * 240000 : when);
 if (Number.isNaN(date.getTime())) {
-  console.error(`gnomon: cannot read "${when}" as a date`);
+  console.error(`solar-position: cannot read "${when}" as a date`);
   process.exit(1);
 }
 

@@ -1,11 +1,11 @@
-# gnomon
+# solar-position
 
 Tells you where the sun is for a time and a place, and what part of the day that makes it:
 dawn, day, golden, dusk or night. The library is one TypeScript file with no dependencies.
 
 A page that follows the time of day usually goes by the clock, with a fixed timetable: dawn
 from 5, day from half past 7, and so on. That is wrong for most of the year and most of the
-world. gnomon asks the sun, and it keeps the timetable for when there is no location to go on.
+world. solar-position asks the sun, and it keeps the timetable for when there is no location to go on.
 
 ## Use it
 
@@ -18,7 +18,7 @@ npm test
 ```
 
 ```ts
-import { sunTimes, sunPosition, phaseAt, light } from 'gnomon';
+import { sunTimes, sunPosition, phaseAt, light } from 'solar-position';
 
 const greenwich = [51.48, 0] as const;
 const midday = new Date('2026-06-21T12:00:00Z');
@@ -40,7 +40,7 @@ comes back as a time is a plain `Date`.
 There is a small command too. After a build, `npm link` puts it on your path:
 
 ```
-> gnomon 37.98 23.73 2026-06-21T17:30:00Z
+> solar-position 37.98 23.73 2026-06-21T17:30:00Z
 37.98, 23.73 on 2026-06-21
 
           here   UTC
