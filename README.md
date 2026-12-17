@@ -3,10 +3,9 @@
 Tells you where the sun is for a time and a place, and what part of the day that makes it:
 dawn, day, golden, dusk or night. The library is one TypeScript file with no dependencies.
 
-My site lights itself by the visitor's clock, with a fixed timetable: dawn from 5, day from
-half past 7, and so on. That is wrong for most of the year and most of the world. gnomon is
-the version that asks the sun. The site still runs on the timetable; this is the library
-that does it properly, and it keeps the timetable for when there is no location to go on.
+A page that follows the time of day usually goes by the clock, with a fixed timetable: dawn
+from 5, day from half past 7, and so on. That is wrong for most of the year and most of the
+world. gnomon asks the sun, and it keeps the timetable for when there is no location to go on.
 
 ## Use it
 
@@ -85,7 +84,7 @@ minute. "Rising" is before solar noon and "setting" is after it.
 `light` turns an altitude into a brightness from 0 to 1 for tinting things: 0 at -6 degrees
 and below, 1 from 6 degrees up, eased in between.
 
-`phaseForHour` is the site's timetable on its own, taking an hour from 0 to 24.
+`phaseForHour` is the timetable on its own, taking an hour from 0 to 24.
 
 ## How it works
 
