@@ -99,7 +99,7 @@ For sunrise and sunset it runs that backwards: find the hour angle at which the 
 not a point. The declination moves a little during the day, so it guesses from noon and
 corrects twice.
 
-The tests check it against published times for Greenwich and Athens, the midnight sun and
+The tests check it against sunrise and sunset times for Greenwich and Athens, the midnight sun and
 polar night in Tromso, and a few things that have to be true anywhere, like the sun being
 due south at noon.
 
